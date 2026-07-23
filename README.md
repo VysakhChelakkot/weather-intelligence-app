@@ -61,6 +61,7 @@ Powered directly by the free, public **Open-Meteo APIs** (Geocoding API & Foreca
 
    - ### Live URL
       Deployed successfully on Cloudflare Pages using the generated GitHub repository.
+
       [https://weather-intelligence-app.vysakhsajith-che.workers.dev/](https://weather-intelligence-app.vysakhsajith-che.workers.dev/)
 
 
