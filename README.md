@@ -45,6 +45,25 @@ Powered directly by the free, public **Open-Meteo APIs** (Geocoding API & Foreca
 8. **Graceful Error Handling**:
    - Clear feedback for invalid city names or network issues, with search suggestions and recovery buttons.
 
+9. ## Deployment Instructions
+
+   - ### AI Studio to GitHub
+      1. Generate the app in Google AI Studio App Build.
+      2. Use **Connect to GitHub** to create the repository.
+
+   - ### GitHub to Cloudflare Pages
+      1. Open Cloudflare → Workers & Pages.
+      2. Create a new Pages project.
+      3. Connect the GitHub repository.
+      4. Use build command: `npm run build`
+      5. Use output directory: `dist`
+      6. Deploy the project.
+
+   - ### Live URL
+      Deployed successfully on Cloudflare Pages using the generated GitHub repository.
+      [https://weather-intelligence-app.vysakhsajith-che.workers.dev/](https://weather-intelligence-app.vysakhsajith-che.workers.dev/)
+
+
 ---
 
 ## 🛠️ Technology Stack
