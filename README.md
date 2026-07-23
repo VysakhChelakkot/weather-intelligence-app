@@ -45,7 +45,7 @@ Powered directly by the free, public **Open-Meteo APIs** (Geocoding API & Foreca
 8. **Graceful Error Handling**:
    - Clear feedback for invalid city names or network issues, with search suggestions and recovery buttons.
 
-9. ## Deployment Instructions
+## Deployment Instructions
 
    - ### AI Studio to GitHub
       1. Generate the app in Google AI Studio App Build.
