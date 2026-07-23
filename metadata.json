@@ -1,0 +1,10 @@
+{
+  "name": "Weather Intelligence",
+  "description": "Hyper-local weather forecasting, 7-day forecast, hourly temperature trends, and smart activity planning recommendations using Open-Meteo.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
